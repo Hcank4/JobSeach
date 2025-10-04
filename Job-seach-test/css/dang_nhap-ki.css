@@ -1,0 +1,92 @@
+
+.login.form-box {
+  background: #fff;
+  border-radius: 8px;
+  padding: 2rem;
+  width: 400px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.login.form-box h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #333;
+}
+
+.social-login {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.social-login button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  padding: 0.5rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-google {
+  background: #fff; color: #444; border-color: #ccc;
+}
+.btn-google:hover {
+  background: #f5f5f5;
+}
+.btn-facebook {
+  background: #1877f2; color: #fff; border-color: #1877f2;
+}
+.btn-facebook:hover {
+  background: #145dbf;
+}
+
+/* Divider "Đăng nhập bằng Email" */
+.auth-divider {
+  position: relative;
+  margin: 1rem 0;
+  text-align: center;
+  color: #777;
+  font-size: 0.9rem;
+}
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  position: absolute;
+  top: 50%; width: 40%; height: 1px; background: #ddd;
+}
+.auth-divider::before { left: 0; }
+.auth-divider::after  { right: 0; }
+
+/* Toggle mắt */
+.position-relative { position: relative; }
+.toggle-password {
+  position: absolute; top: 50%; right: 1rem;
+  transform: translateY(-50%); cursor: pointer; color: #888;
+}
+
+/* Quên mật khẩu */
+.text-forgot {
+  text-align: right;
+  margin-bottom: 1.25rem;
+}
+.text-forgot a {
+  font-size: 0.85rem;
+  color: #18bc9c;
+  text-decoration: none;
+}
+.text-forgot a:hover {
+  text-decoration: underline;
+}
+
+/* Nút chính */
+.login.form-box .btn-primary {
+  background: #18bc9c;
+  border-color: #18bc9c;
+}
+.login.form-box .btn-primary:hover {
+  background: #15a589;
+  border-color: #15a589;
+}

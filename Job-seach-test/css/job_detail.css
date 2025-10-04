@@ -1,0 +1,30 @@
+.job-detail-container {
+  padding: 2rem 0;
+}
+.job-detail-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.job-detail-card h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.job-detail-card .meta {
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}
+.job-detail-card h5 {
+  margin-top: 1.5rem;
+  margin-bottom: .75rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+.job-detail-card p {
+  line-height: 1.6;
+}
+.job-detail-apply-btn {
+  margin-top: 2rem;
+}

@@ -1,0 +1,18 @@
+.apply-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 0;
+}
+.apply-feedback {
+  max-width: 480px;
+  width: 100%;
+}
+.apply-feedback .alert {
+  text-align: center;
+  font-size: 1rem;
+}
+.apply-feedback a {
+  display: inline-block;
+  margin-top: 1rem;
+}

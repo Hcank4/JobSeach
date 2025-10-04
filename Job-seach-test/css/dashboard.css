@@ -1,0 +1,36 @@
+/* Dashboard chung cho cả candidate & recruiter */
+.dashboard-container {
+  padding: 2rem 0;
+}
+.dashboard-header {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+.dashboard-cards .job-card {
+  margin-bottom: 1.5rem;
+  border-radius: 6px;
+  transition: box-shadow .2s;
+}
+.dashboard-cards .job-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.dashboard-table {
+  margin-top: 1rem;
+}
+.dashboard-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.dashboard-table th,
+.dashboard-table td {
+  padding: .75rem;
+  border: 1px solid #dee2e6;
+}
+.dashboard-table th {
+  background-color: #e9ecef;
+  text-align: left;
+}
+.dashboard-back-btn {
+  margin-top: 1.5rem;
+}
